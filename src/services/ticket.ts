@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import getUser from "./getUser";
 import { redirect } from "next/navigation";
 
-export const selectTicket = async () => {
+export const getCreatedTickets = async () => {
   const user = await getUser();
   if (!user) {
     redirect("/login");
@@ -12,6 +12,7 @@ export const selectTicket = async () => {
   const { data, error } = await supabase
     .from("tickets")
     .select()
-    .eq("id_creator", user?.id);
+    .eq("id_creator", user?.id)
+    .order("event_date", { ascending: false });
   return { data, error };
 };

@@ -1,12 +1,12 @@
 "use client";
-import { selectTicket } from "@/services/ticket";
+import { getCreatedTickets } from "@/services/ticket";
 import { useQuery } from "@tanstack/react-query";
 
-export const getTicket = () => {
+export const useCreatedTicket = () => {
   const { data, isPending, error } = useQuery({
     queryKey: ["tickets"],
     queryFn: async () => {
-      const { data, error } = await selectTicket();
+      const { data, error } = await getCreatedTickets();
       if (error) {
         throw new Error(error.message);
       }

@@ -1,12 +1,18 @@
 type props = {
-  status: "active" | "expired";
+  status: "Active" | "Done" | "Expired";
 };
 
 const Status = (props: props) => {
+  let className: string;
+  if (props.status === "Active") {
+    className = "bg-success/40 text-success-fg";
+  } else if (props.status === "Expired") {
+    className = "bg-danger/40 text-danger-fg";
+  } else {
+    className = "bg-blue-500/40 text-blue-300";
+  }
   return (
-    <div
-      className={`${props.status === "active" ? "bg-success-fg/40 text-success" : "bg-danger-fg/40 text-danger"}  inline py-1 px-3 rounded-2xl`}
-    >
+    <div className={`${className} inline py-1 px-3 rounded-2xl`}>
       {props.status}
     </div>
   );
