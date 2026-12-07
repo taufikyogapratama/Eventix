@@ -226,6 +226,7 @@ const createTicket = async (
     description: result.data.description,
     purchase_deadline: deadlineTime,
     quota: result.data.quota,
+    quantity_sold: 0,
     price: result.data.price,
   });
 
