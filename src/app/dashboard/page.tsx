@@ -5,7 +5,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Table, TableBody, TableCell, TableRow } from "@/components/ui/table";
 import Status from "@/components/Status";
 import Link from "next/link";
-import CreatedTicket from "@/components/dashboard/CreatedTicket";
+import CreatedTickets from "@/components/dashboard/CreatedTickets";
 
 const Dashboard = () => {
   return (
@@ -107,11 +107,8 @@ const Dashboard = () => {
           </Card>
         </TabsContent>
 
-        <TabsContent
-          value="Tiket Dibuat"
-          className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"
-        >
-          <CreatedTicket />
+        <TabsContent value="Tiket Dibuat" className="mt-6">
+          <CreatedTickets />
         </TabsContent>
       </Tabs>
     </main>
