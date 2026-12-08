@@ -5,7 +5,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Table, TableBody, TableCell, TableRow } from "@/components/ui/table";
 import Status from "@/components/Status";
 import Link from "next/link";
-import CardTickets from "@/components/dashboard/CardTickets";
+import CreatedTicket from "@/components/dashboard/CreatedTicket";
 
 const Dashboard = () => {
   return (
@@ -15,6 +15,7 @@ const Dashboard = () => {
           Sign out
         </button>
       </form> */}
+
       <div className="max-w-280 mx-auto px-6 md:flex items-center justify-between py-6">
         <div className="mb-4 md:mb-0">
           <h1 className="text-foreground text-[1.75rem] font-bold mb-0.5">
@@ -87,7 +88,7 @@ const Dashboard = () => {
                     Status
                   </TableCell>
                   <TableCell className="pr-5 w-2/3 font-normal">
-                    <Status status="expired" />
+                    <Status status="Expired" />
                   </TableCell>
                 </TableRow>
               </TableBody>
@@ -110,7 +111,7 @@ const Dashboard = () => {
           value="Tiket Dibuat"
           className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"
         >
-          <CardTickets />
+          <CreatedTicket />
         </TabsContent>
       </Tabs>
     </main>
