@@ -22,7 +22,7 @@ const PurchasedTickets = () => {
   if (isPending) return <p className="text-center mt-20">Loading...</p>;
   if (error) return <p>Error: {error.message}</p>;
   if (data?.length === 0)
-    return <p className="text-center mt-20">Belum ada tiket yang dibuat</p>;
+    return <p className="text-center mt-20">Belum ada tiket yang dibeli</p>;
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
       {data?.map((ticket: ticket) => {

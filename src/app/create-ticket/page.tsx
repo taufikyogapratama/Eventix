@@ -6,7 +6,7 @@ const CreateTicket = () => {
   const activation = true;
   return (
     <div className="px-6 max-w-280 mx-auto">
-      <div className="py-6">
+      <div className="py-6 inline-block">
         <Link
           href="/dashboard"
           className="flex items-center gap-1.5 hover:text-accentCS text-sm font-medium"
