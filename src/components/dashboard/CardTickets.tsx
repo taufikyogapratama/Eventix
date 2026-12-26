@@ -4,10 +4,11 @@ import { Table, TableBody, TableCell, TableRow } from "@/components/ui/table";
 import Status from "@/components/Status";
 import { Button } from "@/components/ui/button";
 import { Copy } from "lucide-react";
-import formatDateWIB from "@/utils/formatDateWIB";
+import { formatDateWIB } from "@/utils/formatDateWIB";
 import { handleStatus } from "@/utils/handleStatus";
 import getTimeFromDate from "@/utils/getTimeFromDate";
 import useCopy from "@/hooks/useCopy";
+import Link from "next/link";
 
 type ticket = {
   description: string;
@@ -33,8 +34,11 @@ const CardTickets = (props: props) => {
 
   const { handleCopy, isCopied } = useCopy(props.ticket.id_ticket);
   return (
-    <>
-      <Card key={props.ticket.id_ticket} className="hover:shadow-md/10">
+    <Link
+      href={`/ticket-detail/${props.ticket.id_ticket}?from=dashboard`}
+      className="block h-full"
+    >
+      <Card key={props.ticket.id_ticket} className="h-full hover:shadow-md/10">
         <CardHeader className="">
           <CardTitle className="mb-0">
             <div className="flex items-center justify-between">
@@ -92,7 +96,7 @@ const CardTickets = (props: props) => {
           </Button>
         </div>
       </Card>
-    </>
+    </Link>
   );
 };
 

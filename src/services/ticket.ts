@@ -44,3 +44,13 @@ export const getPurchasedTickets = async () => {
     .in("id_ticket", arrIdTickets);
   return { data, error };
 };
+
+export const getTicket = async (id: string) => {
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("tickets")
+    .select()
+    .eq("id_ticket", id)
+    .single();
+  return { data, error };
+};
