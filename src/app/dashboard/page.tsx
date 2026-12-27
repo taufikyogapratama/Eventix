@@ -30,13 +30,15 @@ const Dashboard = () => {
               <Plus /> Buat Tiket
             </Button>
           </Link>
-          <Button
-            className="flex gap-2 justify-center items-center w-full md:w-auto"
-            variant="outline"
-          >
-            <Search />
-            Cari Tiket
-          </Button>
+          <Link href="/search-ticket">
+            <Button
+              className="flex gap-2 justify-center items-center w-full md:w-auto"
+              variant="outline"
+            >
+              <Search />
+              Cari Tiket
+            </Button>
+          </Link>
         </div>
       </div>
 

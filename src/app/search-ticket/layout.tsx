@@ -1,0 +1,14 @@
+import Navbar from "@/components/navbar/Navbar";
+import requireUser from "@/utils/requireUser";
+
+const searchLayout = async ({ children }: { children: React.ReactNode }) => {
+  const user = await requireUser();
+  return (
+    <>
+      <Navbar variant={user ? "user" : "guest"} />
+      {children}
+    </>
+  );
+};
+
+export default searchLayout;

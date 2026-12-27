@@ -21,21 +21,25 @@ const Hero = () => {
           kode tiket untuk melihat, membayar, dan check-in.
         </p>
         <div className="cta flex gap-4 mt-7">
-          <Button
-            variant="default"
-            size="default"
-            className="flex-1 md:flex-none"
-          >
-            Buat Tiket
-          </Button>
-          <Button
-            variant="outline"
-            size="default"
-            className="flex-1 md:flex-none"
-          >
-            <Search className="mr-2" />
-            Cari Tiket
-          </Button>
+          <Link href="/create-ticket">
+            <Button
+              variant="default"
+              size="default"
+              className="flex-1 md:flex-none"
+            >
+              Buat Tiket
+            </Button>
+          </Link>
+          <Link href="/search-ticket">
+            <Button
+              variant="outline"
+              size="default"
+              className="flex-1 md:flex-none"
+            >
+              <Search className="mr-2" />
+              Cari Tiket
+            </Button>
+          </Link>
         </div>
         <p className="flex text-mutedCS gap-2 mt-5 mb-12 text-sm font-normal">
           <Check className="text-success" />
