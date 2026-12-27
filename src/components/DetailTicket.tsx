@@ -114,7 +114,7 @@ const DetailTicket = (props: props) => {
         </section>
       </div>
       <section className="w-full border border-border bg-surface rounded-2xl p-6 my-6">
-        <Button className="w-full h-16 text-xl font-medium" size="default">
+        <Button className="w-full md:h-16! text-xl font-medium" size="default">
           Beli
         </Button>
       </section>
